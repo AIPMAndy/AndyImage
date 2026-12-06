@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-07",
+  "note": "Star 为公开网页快照（不同抓取日期），非实时数据；null 表示未核实。仅索引原项目，第三方素材和提示词的授权不等同于代码许可。",
+  "entries": [
+    {
+      "repo": "freestylefly/awesome-gpt-image-2",
+      "model": "GPT Image",
+      "type": "案例与 Skill",
+      "description": "完整提示词、视觉案例、生产模板和复用技能。",
+      "stars_snapshot": "36.1k",
+      "license_code": "MIT",
+      "demo": "https://gpt-image2.canghe.ai/",
+      "source": "https://github.com/freestylefly/awesome-gpt-image-2",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "model": "Gemini",
+      "type": "案例库",
+      "description": "多语言 Nano Banana 图像案例，可按场景探索。",
+      "stars_snapshot": "13.9k",
+      "license_code": "待核验",
+      "demo": "https://youmind.com/nano-banana-pro-prompts",
+      "source": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "YouMind-OpenLab/awesome-gpt-image-2",
+      "model": "GPT Image",
+      "type": "案例库",
+      "description": "多语言生图案例，覆盖排版、插画和商业视觉。",
+      "stars_snapshot": "10.4k",
+      "license_code": "待核验",
+      "demo": "https://youmind.com/gpt-image-2-prompts",
+      "source": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "ZeroLu/awesome-nanobanana-pro",
+      "model": "Gemini",
+      "type": "案例库",
+      "description": "精选 Nano Banana Pro 提示词和效果示例。",
+      "stars_snapshot": "10.4k",
+      "license_code": "MIT",
+      "demo": null,
+      "source": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "wuyoscar/GPT-Image2-Skill",
+      "model": "GPT Image",
+      "type": "Agent Skill",
+      "description": "生图、改图、提示词库及 CLI；API 调用可能收费。",
+      "stars_snapshot": "6.3k",
+      "license_code": "待核验",
+      "demo": null,
+      "source": "https://github.com/wuyoscar/GPT-Image2-Skill",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "ai-boost/awesome-image-video-prompts",
+      "model": "多模型",
+      "type": "工作流",
+      "description": "带来源、提示词与输出案例的图像和视频工作流。",
+      "stars_snapshot": "3.4k",
+      "license_code": "待核验",
+      "demo": "https://agentcraft.dev/en/prompts/",
+      "source": "https://github.com/ai-boost/awesome-image-video-prompts",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "VaneAi888/vane-gpt-image-skills",
+      "model": "GPT Image",
+      "type": "Agent Skill",
+      "description": "动态表情包、电影海报、书籍海报与红包封面玩法。",
+      "stars_snapshot": "565",
+      "license_code": "MIT",
+      "demo": null,
+      "source": "https://github.com/VaneAi888/vane-gpt-image-skills",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "joeseesun/qiaomu-codex-imagegen",
+      "model": "GPT Image",
+      "type": "Agent Skill",
+      "description": "社媒封面、海报、MCP 与 CLI；需 Codex 生图权限。",
+      "stars_snapshot": null,
+      "license_code": "待核验",
+      "demo": null,
+      "source": "https://github.com/joeseesun/qiaomu-codex-imagegen",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "Lizhizhiyi/awesome-ai-image-prompts",
+      "model": "多模型",
+      "type": "案例库",
+      "description": "多模型提示词及本地图例；代码与内容授权分别核验。",
+      "stars_snapshot": null,
+      "license_code": "分别核验",
+      "demo": null,
+      "source": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    },
+    {
+      "repo": "heromm/gpt_image_2_skill",
+      "model": "GPT Image",
+      "type": "Agent Skill",
+      "description": "分类图例、提示词、生成和编辑工作流；注意 API 成本。",
+      "stars_snapshot": null,
+      "license_code": "待核验",
+      "demo": null,
+      "source": "https://github.com/heromm/gpt_image_2_skill",
+      "review": "已查阅公开项目说明，未安装或复测",
+      "checked": "2026-12-07"
+    }
+  ]
+}
