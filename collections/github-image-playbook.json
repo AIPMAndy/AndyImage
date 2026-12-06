@@ -479,6 +479,31 @@
       "stars_source": "https://github.com/xinntao/Real-ESRGAN",
       "license_source": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE",
       "license_checked": "2026-12-07"
+    },
+    {
+      "repo": "Tongyi-MAI/Z-Image",
+      "model": "Z-Image",
+      "type": "图像模型与工作流",
+      "description": "通义造相官方 6B 生图模型系列，公开 Z-Image 与 Turbo 权重入口；官方展示写实摄影、中英文文字排版与创意案例。Turbo 主打低步数生成；README 中 Edit 与 Omni-Base 标记待发布，不视为已开放功能。",
+      "stars_snapshot": "12.2k",
+      "license_code": "Apache-2.0（仓库）",
+      "demo": "https://github.com/Tongyi-MAI/Z-Image#-showcase",
+      "source": "https://github.com/Tongyi-MAI/Z-Image",
+      "review": "已核对公开仓库、官方 README、LICENSE 与公开案例入口；未安装、未下载权重、未生成复测。",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/Tongyi-MAI/Z-Image",
+      "license_assets": "仓库代码 Apache-2.0；具体权重许可、示例图和用户素材须分别核验，不搬运。",
+      "cost_dependencies": "本地推理需 PyTorch 或 Diffusers、对应权重与兼容算力；官方称 Turbo 可在 16GB 显存设备运行，未实测；在线演示额度与费用未核实。",
+      "license_source": "https://github.com/Tongyi-MAI/Z-Image/blob/main/LICENSE",
+      "license_checked": "2026-12-07",
+      "guide": "https://github.com/Tongyi-MAI/Z-Image/blob/main/README.md",
+      "use_cases": [
+        "图像生成",
+        "人像摄影",
+        "排版与海报",
+        "商业视觉"
+      ]
     }
   ]
 }
