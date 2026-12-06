@@ -405,6 +405,32 @@
         "知识信息图",
         "排版与海报"
       ]
+    },
+    {
+      "repo": "QwenLM/Qwen-Image",
+      "model": "Qwen Image",
+      "type": "图像模型与工作流",
+      "description": "官方中文文字排版及图像编辑案例；支持海报、知识图、漫画与参考图编辑，提供公开权重版本的推理说明。",
+      "stars_snapshot": "8.5k",
+      "license_code": "Apache-2.0（仓库）",
+      "demo": "https://github.com/QwenLM/Qwen-Image",
+      "source": "https://github.com/QwenLM/Qwen-Image",
+      "review": "原仓库公开且未归档；已核对官方 README、公开案例及 LICENSE；未安装或生成复测。",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/QwenLM/Qwen-Image",
+      "license_assets": "仓库代码 Apache-2.0；各版本模型权重、示例图、商标及用户素材许可须分别核验。未搬运。",
+      "cost_dependencies": "公开权重版本可本地推理，需兼容 Diffusers/PyTorch、权重与充足算力；Qwen Chat 及云 API 的额度和计费另核。不可由仓库许可推断 2.0 权重开放。",
+      "license_source": "https://github.com/QwenLM/Qwen-Image/blob/main/LICENSE",
+      "license_checked": "2026-12-07",
+      "guide": "https://github.com/QwenLM/Qwen-Image/blob/main/README.md",
+      "use_cases": [
+        "知识信息图",
+        "排版与海报",
+        "商业视觉",
+        "图像编辑",
+        "图像生成"
+      ]
     }
   ]
 }
