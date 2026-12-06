@@ -6,6 +6,28 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
+
+## 🌐 全球 AI 生图玩法库 / Global Image Playbook
+
+**[打开 AndyImage 在线集合](https://aipmandy.github.io/andy-image/)** · [机器可读项目索引](collections/github-image-playbook.json)
+
+精选 GitHub 上的图像生成案例、提示词和 Agent Skills，按模型、用途、Star 快照搜索筛选。所有项目保留原作者和源仓库链接；上游代码与图像内容许可分别核验。免费浏览不代表模型/API 免费。首批为 10 个项目，来源为公开项目说明，尚未逐一安装复测。
+
+| 项目 | 模型 | 用途 | Star 快照 |
+|---|---|---|---|
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | GPT Image | 案例与 Skill | 36.1k |
+| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | Gemini | 案例库 | 13.9k |
+| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | GPT Image | 案例库 | 10.4k |
+| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | Gemini | 案例库 | 10.4k |
+| [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | GPT Image | Agent Skill | 6.3k |
+| [ai-boost/awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | 多模型 | 工作流 | 3.4k |
+| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image | Agent Skill | 565 |
+| [joeseesun/qiaomu-codex-imagegen](https://github.com/joeseesun/qiaomu-codex-imagegen) | GPT Image | Agent Skill | 未核实 |
+| [Lizhizhiyi/awesome-ai-image-prompts](https://github.com/Lizhizhiyi/awesome-ai-image-prompts) | 多模型 | 案例库 | 未核实 |
+| [heromm/gpt_image_2_skill](https://github.com/heromm/gpt_image_2_skill) | GPT Image | Agent Skill | 未核实 |
+
+> Star 为不同抓取日期的公开网页快照，非实时排名。欢迎通过 Issues 推荐项目。网站从项目索引读取数据，失败时使用内置快照。We curate and credit upstream creators; no third-party asset ownership is implied.
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
@@ -37,7 +59,7 @@ AndyImage 是一个精心策划的AI图像生成提示词集合，涵盖主流�
 
 - ✅ **多模型支持** - GPT Image 2、Midjourney、Stable Diffusion、DALL-E 3、Flux、Ideogram
 - ✅ **分类详细** - 按场景、风格、主题科学分类
-- ✅ **实战验证** - 所有提示词都经过实际测试
+- ✅ **验证状态** - 区分公开案例、原创模板与实际复测；尚未逐一核验历史提示词
 - ✅ **持续更新** - 定期添加新的高质量提示词
 - ✅ **中英双语** - 完整的中英文说明
 - ✅ **社区驱动** - 欢迎贡献和反馈
