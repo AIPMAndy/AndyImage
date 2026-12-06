@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-07",
-  "note": "Star 为 2026-12-07 核查的 GitHub 公开页面显示快照（可能为四舍五入值），非实时排名；stars_checked 标记核查日期。第三方素材、提示词和模型权重授权不等同于代码/工作流许可。",
+  "note": "Star 为 GitHub 公开页面显示快照（可能四舍五入），stars_checked 为核查日期而非抓取时间或实时排名。第三方素材、提示词和模型权重授权不等同于代码/工作流许可。",
   "entries": [
     {
       "repo": "freestylefly/awesome-gpt-image-2",
@@ -25,15 +25,17 @@
       "type": "案例库",
       "description": "多语言 Nano Banana 图像案例，可按场景探索。",
       "stars_snapshot": "14.0k",
-      "license_code": "待核验",
+      "license_code": "CC BY 4.0（仓库作品许可，非软件专用许可）",
       "demo": "https://youmind.com/nano-banana-pro-prompts",
       "source": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
       "review": "公开仓库可访问；本轮核对项目说明与 Star，未安装、未生成复测",
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-      "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "生成需 Gemini 图像权限，API 可能计费"
+      "license_assets": "仓库 LICENSE 为 CC BY 4.0；第三方示例图、肖像和商标仍须逐项核验。仅链接原站。",
+      "cost_dependencies": "生成需 Gemini 图像权限，API 可能计费",
+      "license_source": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     },
     {
       "repo": "YouMind-OpenLab/awesome-gpt-image-2",
@@ -41,15 +43,17 @@
       "type": "案例库",
       "description": "多语言生图案例，覆盖排版、插画和商业视觉。",
       "stars_snapshot": "10.4k",
-      "license_code": "待核验",
+      "license_code": "CC BY 4.0（仓库作品许可，非软件专用许可）",
       "demo": "https://youmind.com/gpt-image-2-prompts",
       "source": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
       "review": "公开仓库可访问；本轮核对项目说明与 Star，未安装、未生成复测",
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
-      "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "生成需 GPT Image 权限，API 可能计费"
+      "license_assets": "仓库 LICENSE 为 CC BY 4.0；第三方示例图、肖像和商标仍须逐项核验。仅链接原站。",
+      "cost_dependencies": "生成需 GPT Image 权限，API 可能计费",
+      "license_source": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     },
     {
       "repo": "ZeroLu/awesome-nanobanana-pro",
@@ -137,15 +141,17 @@
       "type": "案例库",
       "description": "多模型提示词及本地图例；代码与内容授权分别核验。",
       "stars_snapshot": "9",
-      "license_code": "分别核验",
+      "license_code": "MIT（代码）",
       "demo": null,
       "source": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts",
       "review": "公开仓库可访问；本轮核对项目说明与 Star，未安装、未生成复测",
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts",
-      "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "多模型依赖和费用随工具变化"
+      "license_assets": "提示词、生成图、元数据和图库内容为 CC BY-NC-SA 4.0，禁止未经另行授权的商业使用；第三方权利不随许可授予。",
+      "cost_dependencies": "多模型依赖和费用随工具变化",
+      "license_source": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     },
     {
       "repo": "heromm/gpt_image_2_skill",
@@ -153,15 +159,17 @@
       "type": "Agent Skill",
       "description": "分类图例、提示词、生成和编辑工作流；注意 API 成本。",
       "stars_snapshot": "0",
-      "license_code": "待核验",
+      "license_code": "MIT",
       "demo": null,
       "source": "https://github.com/heromm/gpt_image_2_skill",
       "review": "公开仓库可访问；本轮核对项目说明与 Star，未安装、未生成复测",
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/heromm/gpt_image_2_skill",
-      "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "CLI/Skill 需模型权限，API 可能计费"
+      "license_assets": "LICENSE 署名 Wuyoscar，代码许可已核验；上游代码关联及第三方示例授权另行核验，未复制。",
+      "cost_dependencies": "CLI/Skill 需模型权限，API 可能计费",
+      "license_source": "https://github.com/heromm/gpt_image_2_skill/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     },
     {
       "repo": "black-forest-labs/skills",
@@ -226,6 +234,60 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/lllyasviel/ControlNet",
       "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站"
+    },
+    {
+      "repo": "JimmyLv/awesome-nano-banana",
+      "model": "Gemini",
+      "type": "案例库",
+      "description": "同提示词 Gemini 与 GPT-4o 对照案例，覆盖创意广告、商品视觉、材质替换和 3D 效果；README 含作者归属。",
+      "stars_snapshot": "8.8k",
+      "license_code": "CC BY 4.0（原创内容；存在例外）",
+      "license_assets": "继承上游原始内容 CC BY 4.0，单案例 ATTRIBUTION.yml 可覆盖；第三方素材及代码单独许可未全部核验，仅链接。",
+      "cost_dependencies": "阅读免费；复现需 Gemini 或 GPT 图像服务及额度；外部推广服务可能计费。",
+      "demo": null,
+      "review": "已读原 README 和 LICENSE；未安装或生成复测",
+      "source": "https://github.com/JimmyLv/awesome-nano-banana",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/JimmyLv/awesome-nano-banana",
+      "license_source": "https://github.com/JimmyLv/awesome-nano-banana/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
+    },
+    {
+      "repo": "tencent-ailab/IP-Adapter",
+      "model": "Stable Diffusion",
+      "type": "工作流",
+      "description": "用参考图约束生成风格与视觉特征，支持 SD 1.5/SDXL 图像变体、局部重绘和 ControlNet 联动；含 Notebook 演示。",
+      "stars_snapshot": "6.7k",
+      "license_code": "Apache-2.0",
+      "license_assets": "代码许可不代表模型权重、训练数据及参考图授权；仅链接原项目。",
+      "cost_dependencies": "需要 Diffusers、匹配的模型权重和算力；本地运行无强制 API 调用，但硬件与云 GPU 可能产生成本。",
+      "demo": null,
+      "review": "已核对原项目 README、许可标识、Notebook 入口；未安装或生成复测",
+      "source": "https://github.com/tencent-ailab/IP-Adapter",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/tencent-ailab/IP-Adapter",
+      "license_source": "https://github.com/tencent-ailab/IP-Adapter/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
+    },
+    {
+      "repo": "YouMind-OpenLab/ai-image-prompts-skill",
+      "model": "多模型",
+      "type": "Agent Skill",
+      "description": "以用途搜索并改写跨模型提示词，支持商品主图、广告、海报、信息图、社媒封面等；提供原案例图与提示词入口。",
+      "stars_snapshot": "1.4k",
+      "license_code": "MIT",
+      "license_assets": "Skill 代码 MIT；社区来源图像及提示词未逐项授权，不能据此认定可商用。仅链接原站。",
+      "cost_dependencies": "需要兼容 Agent；更新脚本依赖 Node.js/pnpm 和网络；生成图片需单独模型权限，可能计费。",
+      "demo": null,
+      "review": "已核对原 README 的分类、用法及 MIT 许可标识；未安装或执行 Skill，未生成复测",
+      "source": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
+      "license_source": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     }
   ]
 }
