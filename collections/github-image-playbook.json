@@ -431,6 +431,54 @@
         "图像编辑",
         "图像生成"
       ]
+    },
+    {
+      "repo": "ZhengPeng7/BiRefNet",
+      "model": "BiRefNet",
+      "type": "图像后处理",
+      "description": "高分辨率前景分割与抠图，适合生成透明商品素材、替换背景及批量合成；官方提供抠图示例、模型与推理教程。",
+      "stars_snapshot": "4.5k",
+      "license_code": "MIT",
+      "demo": "https://github.com/ZhengPeng7/BiRefNet",
+      "license_assets": "代码 MIT；各版本权重、数据集及输入/示例图片许可需分别核验。未复制素材。",
+      "cost_dependencies": "本地推理需对应权重与 PyTorch 等依赖，硬件要求因版本与分辨率而异；在线 Space/Colab 配额及价格未核验。",
+      "guide": "https://github.com/ZhengPeng7/BiRefNet/tree/main/tutorials",
+      "use_cases": [
+        "商品图",
+        "图像编辑",
+        "背景移除"
+      ],
+      "source": "https://github.com/ZhengPeng7/BiRefNet",
+      "review": "公开仓库未归档；已核对官方 README、示例入口和 LICENSE，未安装、未生成或实际修复复测",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/ZhengPeng7/BiRefNet",
+      "license_source": "https://github.com/ZhengPeng7/BiRefNet/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
+    },
+    {
+      "repo": "xinntao/Real-ESRGAN",
+      "model": "Real-ESRGAN",
+      "type": "图像后处理",
+      "description": "经典超分辨率与图像修复工具，支持通用图像、动漫图及透明通道；官方展示对比案例并提供便携程序、Python 推理方式。放大可能生成不真实细节。",
+      "stars_snapshot": "38k",
+      "license_code": "BSD-3-Clause",
+      "demo": "https://github.com/xinntao/Real-ESRGAN",
+      "license_assets": "代码 BSD-3-Clause；不同模型权重、第三方插件与输入/示例图须各自核验许可。未复制素材。",
+      "cost_dependencies": "Python 方案依赖 PyTorch、BasicSR 等及权重；另有 NCNN 便携程序，需兼容硬件；在线演示可能收费或限额，未调用。",
+      "guide": "https://github.com/xinntao/Real-ESRGAN#-quick-inference",
+      "use_cases": [
+        "商品图",
+        "图像编辑",
+        "高清放大"
+      ],
+      "source": "https://github.com/xinntao/Real-ESRGAN",
+      "review": "公开仓库未归档；已核对官方 README、示例入口和 LICENSE，未安装、未生成或实际修复复测",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/xinntao/Real-ESRGAN",
+      "license_source": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE",
+      "license_checked": "2026-12-07"
     }
   ]
 }
