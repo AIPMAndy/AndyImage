@@ -17,7 +17,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/freestylefly/awesome-gpt-image-2",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "生成需 GPT Image 服务及额度"
+      "cost_dependencies": "生成需 GPT Image 服务及额度",
+      "use_cases": [
+        "提示词与案例",
+        "商业视觉"
+      ]
     },
     {
       "repo": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
@@ -35,7 +39,10 @@
       "license_assets": "仓库 LICENSE 为 CC BY 4.0；第三方示例图、肖像和商标仍须逐项核验。仅链接原站。",
       "cost_dependencies": "生成需 Gemini 图像权限，API 可能计费",
       "license_source": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "提示词与案例"
+      ]
     },
     {
       "repo": "YouMind-OpenLab/awesome-gpt-image-2",
@@ -53,7 +60,11 @@
       "license_assets": "仓库 LICENSE 为 CC BY 4.0；第三方示例图、肖像和商标仍须逐项核验。仅链接原站。",
       "cost_dependencies": "生成需 GPT Image 权限，API 可能计费",
       "license_source": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "排版与海报",
+        "商业视觉"
+      ]
     },
     {
       "repo": "ZeroLu/awesome-nanobanana-pro",
@@ -69,7 +80,10 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/ZeroLu/awesome-nanobanana-pro",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "生成需 Gemini 图像权限"
+      "cost_dependencies": "生成需 Gemini 图像权限",
+      "use_cases": [
+        "提示词与案例"
+      ]
     },
     {
       "repo": "wuyoscar/GPT-Image2-Skill",
@@ -85,7 +99,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/wuyoscar/GPT-Image2-Skill",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "CLI/Skill 需适配环境及模型权限；API 可能计费"
+      "cost_dependencies": "CLI/Skill 需适配环境及模型权限；API 可能计费",
+      "use_cases": [
+        "图像编辑",
+        "提示词与案例"
+      ]
     },
     {
       "repo": "ai-boost/awesome-image-video-prompts",
@@ -101,7 +119,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/ai-boost/awesome-image-video-prompts",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "所选图像或视频模型可能计费"
+      "cost_dependencies": "所选图像或视频模型可能计费",
+      "use_cases": [
+        "提示词与案例",
+        "视频工作流"
+      ]
     },
     {
       "repo": "VaneAi888/vane-gpt-image-skills",
@@ -117,7 +139,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/VaneAi888/vane-gpt-image-skills",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "需兼容 Agent 与生图权限"
+      "cost_dependencies": "需兼容 Agent 与生图权限",
+      "use_cases": [
+        "排版与海报",
+        "表情包"
+      ]
     },
     {
       "repo": "joeseesun/qiaomu-codex-imagegen",
@@ -133,7 +159,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/joeseesun/qiaomu-codex-imagegen",
       "license_assets": "第三方图像与提示词授权未逐项核验，仅链接原站",
-      "cost_dependencies": "需 Codex 登录及内置生图权限"
+      "cost_dependencies": "需 Codex 登录及内置生图权限",
+      "use_cases": [
+        "社媒封面",
+        "排版与海报"
+      ]
     },
     {
       "repo": "Lizhizhiyi/awesome-ai-image-prompts",
@@ -151,7 +181,10 @@
       "license_assets": "提示词、生成图、元数据和图库内容为 CC BY-NC-SA 4.0，禁止未经另行授权的商业使用；第三方权利不随许可授予。",
       "cost_dependencies": "多模型依赖和费用随工具变化",
       "license_source": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "提示词与案例"
+      ]
     },
     {
       "repo": "heromm/gpt_image_2_skill",
@@ -169,7 +202,11 @@
       "license_assets": "LICENSE 署名 Wuyoscar，代码许可已核验；上游代码关联及第三方示例授权另行核验，未复制。",
       "cost_dependencies": "CLI/Skill 需模型权限，API 可能计费",
       "license_source": "https://github.com/heromm/gpt_image_2_skill/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "图像编辑",
+        "提示词与案例"
+      ]
     },
     {
       "repo": "black-forest-labs/skills",
@@ -185,7 +222,11 @@
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/black-forest-labs/skills",
-      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站"
+      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站",
+      "use_cases": [
+        "图像编辑",
+        "排版与海报"
+      ]
     },
     {
       "repo": "comfyanonymous/ComfyUI_examples",
@@ -201,7 +242,11 @@
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/comfyanonymous/ComfyUI_examples",
-      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站"
+      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站",
+      "use_cases": [
+        "图像编辑",
+        "构图控制"
+      ]
     },
     {
       "repo": "Comfy-Org/workflow_templates",
@@ -217,7 +262,11 @@
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/Comfy-Org/workflow_templates",
-      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站"
+      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站",
+      "use_cases": [
+        "图像生成",
+        "构图控制"
+      ]
     },
     {
       "repo": "lllyasviel/ControlNet",
@@ -233,7 +282,10 @@
       "checked": "2026-12-07",
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/lllyasviel/ControlNet",
-      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站"
+      "license_assets": "代码/工作流许可不代表第三方图像、提示词或模型权重许可；仅链接原站",
+      "use_cases": [
+        "构图控制"
+      ]
     },
     {
       "repo": "JimmyLv/awesome-nano-banana",
@@ -251,7 +303,12 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/JimmyLv/awesome-nano-banana",
       "license_source": "https://github.com/JimmyLv/awesome-nano-banana/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "商业视觉",
+        "商品图",
+        "图像编辑"
+      ]
     },
     {
       "repo": "tencent-ailab/IP-Adapter",
@@ -269,7 +326,11 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/tencent-ailab/IP-Adapter",
       "license_source": "https://github.com/tencent-ailab/IP-Adapter/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "参考图一致性",
+        "图像编辑"
+      ]
     },
     {
       "repo": "YouMind-OpenLab/ai-image-prompts-skill",
@@ -287,7 +348,63 @@
       "stars_checked": "2026-12-07",
       "stars_source": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
       "license_source": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/LICENSE",
-      "license_checked": "2026-12-07"
+      "license_checked": "2026-12-07",
+      "use_cases": [
+        "商品图",
+        "社媒封面",
+        "排版与海报",
+        "知识信息图"
+      ]
+    },
+    {
+      "repo": "lllyasviel/IC-Light",
+      "model": "Stable Diffusion",
+      "type": "工作流",
+      "description": "利用文字或背景条件重新布光，保留前景主体的视觉识别特征；原 README 提供多种光照案例，可用于人像与商品场景探索。",
+      "stars_snapshot": "8.6k",
+      "license_code": "Apache-2.0",
+      "demo": "https://github.com/lllyasviel/IC-Light#screenshot",
+      "source": "https://github.com/lllyasviel/IC-Light",
+      "review": "原仓库公开且未归档；已核对 README、LICENSE 及公开示例说明；未安装、执行或生成复测",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/lllyasviel/IC-Light",
+      "license_assets": "代码许可已核查；模型权重与示例图授权另行核验，仅链接原项目。",
+      "cost_dependencies": "本地示例需 Python 3.10、PyTorch/CUDA、依赖及模型权重；本地算力或云 GPU 可能产生成本。官方 Space 的实时可用性未验证。",
+      "license_source": "https://github.com/lllyasviel/IC-Light/blob/main/LICENSE",
+      "license_checked": "2026-12-07",
+      "guide": "https://github.com/lllyasviel/IC-Light#get-started",
+      "use_cases": [
+        "图像编辑",
+        "商品图",
+        "人像摄影"
+      ]
+    },
+    {
+      "repo": "buluslan/gpt-image2-ecommerce",
+      "model": "GPT Image",
+      "type": "Agent Skill",
+      "description": "面向跨境电商的 39 类场景模板，包含主图、场景图、规格图、换色与套图风格约束，提供手动提示词包及技术预检；不是平台审核保证。",
+      "stars_snapshot": "468",
+      "license_code": "MIT",
+      "demo": null,
+      "source": "https://github.com/buluslan/gpt-image2-ecommerce",
+      "review": "原仓库公开且未归档；已核对 README、LICENSE 及公开示例说明；未安装、执行或生成复测",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/buluslan/gpt-image2-ecommerce",
+      "license_assets": "代码许可已核查；用户产品照片、第三方样例、商标和参考素材须有相应授权，未搬运。",
+      "cost_dependencies": "手动模式无需配置 API 密钥；生成仍需图像服务权限。API 模式可能计费；脚本依赖 bash、jq、curl 等，技术预检需 Python/Pillow。",
+      "license_source": "https://github.com/buluslan/gpt-image2-ecommerce/blob/main/LICENSE",
+      "license_checked": "2026-12-07",
+      "guide": "https://github.com/buluslan/gpt-image2-ecommerce#-快速开始",
+      "use_cases": [
+        "商品图",
+        "商业视觉",
+        "图像编辑",
+        "知识信息图",
+        "排版与海报"
+      ]
     }
   ]
 }
