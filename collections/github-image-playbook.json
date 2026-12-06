@@ -504,6 +504,58 @@
         "排版与海报",
         "商业视觉"
       ]
+    },
+    {
+      "repo": "Acly/krita-ai-diffusion",
+      "model": "ComfyUI",
+      "type": "工作流",
+      "description": "Krita 画布内的 AI 编辑插件，支持选区生成填充、扩图、分层区域提示词、草图控制与高清放大；适合逐步修订商品图和插画。官方提供 Gallery 与操作视频。",
+      "stars_snapshot": "11k",
+      "license_code": "GPL-3.0（插件代码）",
+      "demo": "https://github.com/Acly/krita-ai-diffusion#gallery",
+      "guide": "https://docs.interstice.cloud/installation",
+      "license_assets": "插件代码 GPL-3.0；示例图、输入素材、ComfyUI 扩展及模型权重各自许可另核，仅链接。",
+      "cost_dependencies": "需要 Krita 5.2+ 与 ComfyUI 后端、相应节点和权重；可本地运行，官方推荐 NVIDIA 6GB+ 显存，Apple Silicon 需 macOS 14+；云端服务可能收费。",
+      "review": "已核对公开未归档仓库、README、LICENSE 与官方 Gallery 入口；未安装、未生成复测。",
+      "use_cases": [
+        "图像编辑",
+        "商品图",
+        "商业视觉",
+        "构图控制",
+        "高清放大",
+        "局部重绘与扩图"
+      ],
+      "source": "https://github.com/Acly/krita-ai-diffusion",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/Acly/krita-ai-diffusion",
+      "license_source": "https://github.com/Acly/krita-ai-diffusion/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
+    },
+    {
+      "repo": "geekyutao/Inpaint-Anything",
+      "model": "Stable Diffusion",
+      "type": "工作流",
+      "description": "基于分割与图像修复模型，通过选中对象完成移除、文字引导填充或背景替换，README 提供对比案例；main_2026 为测试版，主分支 SD2 权重已不再可下载。",
+      "stars_snapshot": "7.7k",
+      "license_code": "Apache-2.0（main 分支代码）",
+      "demo": "https://github.com/geekyutao/Inpaint-Anything#-features",
+      "guide": "https://github.com/geekyutao/Inpaint-Anything/tree/main_2026",
+      "license_assets": "main 分支代码 Apache-2.0；示例图、输入素材、分割和扩散模型权重授权另核；beta 分支许可证未单独核验。",
+      "cost_dependencies": "本地需 Python、PyTorch、分割及修复权重；README 声明 main_2026 beta 需 Python 3.12+、PyTorch 2.7+、CUDA 12.6+；在线演示额度与费用未核验。",
+      "review": "已核对公开未归档仓库、main README、LICENSE 和案例入口；beta 仅依据 README 说明，未安装、未生成复测。",
+      "use_cases": [
+        "图像编辑",
+        "商品图",
+        "背景移除",
+        "局部重绘与扩图"
+      ],
+      "source": "https://github.com/geekyutao/Inpaint-Anything",
+      "checked": "2026-12-07",
+      "stars_checked": "2026-12-07",
+      "stars_source": "https://github.com/geekyutao/Inpaint-Anything",
+      "license_source": "https://github.com/geekyutao/Inpaint-Anything/blob/main/LICENSE",
+      "license_checked": "2026-12-07"
     }
   ]
 }
