@@ -11,7 +11,7 @@
 
 **[打开 AndyImage 在线集合](https://aipmandy.github.io/andy-image/)** · [机器可读项目索引](collections/github-image-playbook.json)
 
-精选 GitHub 上的图像生成案例、提示词、Agent Skills 与节点工作流。保留原作者及源仓库链接；上游代码、素材与模型权重许可分别核验。免费浏览不代表模型/API 免费。当前 22 个项目，公开文档已核查，未安装或生成复测。可按实际应用场景筛选，例如商品图、社媒封面、知识信息图、图像编辑、背景移除和高清放大。
+精选 GitHub 上的图像生成案例、提示词、Agent Skills 与节点工作流。保留原作者及源仓库链接；上游代码、素材与模型权重许可分别核验。免费浏览不代表模型/API 免费。当前 23 个项目，公开文档已核查，未安装或生成复测。可按实际应用场景筛选，例如商品图、社媒封面、知识信息图、图像编辑、背景移除和高清放大。
 
 | 项目 | 模型 | 用途 | Star 快照 |
 |---|---|---|---|
@@ -37,6 +37,7 @@
 | [QwenLM/Qwen-Image](https://github.com/QwenLM/Qwen-Image) | Qwen Image | 图像模型与工作流 | 8.5k |
 | [ZhengPeng7/BiRefNet](https://github.com/ZhengPeng7/BiRefNet) | BiRefNet | 图像后处理 | 4.5k |
 | [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Real-ESRGAN | 图像后处理 | 38k |
+| [Tongyi-MAI/Z-Image](https://github.com/Tongyi-MAI/Z-Image) | Z-Image | 图像模型与工作流 | 12.2k |
 
 > Star 为 2026-12-07 核查的 GitHub 公开页面快照，非实时排名。详情（费用/依赖、许可边界与核查状态）见 JSON 索引。网站在线读取索引，失败时使用内置快照。We curate and credit upstream creators; no third-party asset ownership is implied.
 
