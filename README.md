@@ -11,22 +11,26 @@
 
 **[打开 AndyImage 在线集合](https://aipmandy.github.io/andy-image/)** · [机器可读项目索引](collections/github-image-playbook.json)
 
-精选 GitHub 上的图像生成案例、提示词和 Agent Skills，按模型、用途、Star 快照搜索筛选。所有项目保留原作者和源仓库链接；上游代码与图像内容许可分别核验。免费浏览不代表模型/API 免费。首批为 10 个项目，来源为公开项目说明，尚未逐一安装复测。
+精选 GitHub 上的图像生成案例、提示词、Agent Skills 与节点工作流。保留原作者及源仓库链接；上游代码、素材与模型权重许可分别核验。免费浏览不代表模型/API 免费。当前 14 个项目，公开文档已核查，未安装或生成复测。
 
 | 项目 | 模型 | 用途 | Star 快照 |
 |---|---|---|---|
-| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | GPT Image | 案例与 Skill | 36.1k |
-| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | Gemini | 案例库 | 13.9k |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | GPT Image | 案例与 Skill | 36.4k |
+| [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) | Gemini | 案例库 | 14.0k |
 | [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | GPT Image | 案例库 | 10.4k |
 | [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | Gemini | 案例库 | 10.4k |
 | [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | GPT Image | Agent Skill | 6.3k |
-| [ai-boost/awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | 多模型 | 工作流 | 3.4k |
-| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image | Agent Skill | 565 |
-| [joeseesun/qiaomu-codex-imagegen](https://github.com/joeseesun/qiaomu-codex-imagegen) | GPT Image | Agent Skill | 未核实 |
-| [Lizhizhiyi/awesome-ai-image-prompts](https://github.com/Lizhizhiyi/awesome-ai-image-prompts) | 多模型 | 案例库 | 未核实 |
-| [heromm/gpt_image_2_skill](https://github.com/heromm/gpt_image_2_skill) | GPT Image | Agent Skill | 未核实 |
+| [ai-boost/awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | 多模型 | 工作流 | 3.7k |
+| [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | GPT Image | Agent Skill | 1.9k |
+| [joeseesun/qiaomu-codex-imagegen](https://github.com/joeseesun/qiaomu-codex-imagegen) | GPT Image | Agent Skill | 142 |
+| [Lizhizhiyi/awesome-ai-image-prompts](https://github.com/Lizhizhiyi/awesome-ai-image-prompts) | 多模型 | 案例库 | 9 |
+| [heromm/gpt_image_2_skill](https://github.com/heromm/gpt_image_2_skill) | GPT Image | Agent Skill | 0 |
+| [black-forest-labs/skills](https://github.com/black-forest-labs/skills) | FLUX | Agent Skill | 145 |
+| [comfyanonymous/ComfyUI_examples](https://github.com/comfyanonymous/ComfyUI_examples) | ComfyUI | 工作流 | 4.7k |
+| [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates) | ComfyUI | 工作流 | 1.6k |
+| [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) | Stable Diffusion | 工作流 | 34.2k |
 
-> Star 为不同抓取日期的公开网页快照，非实时排名。欢迎通过 Issues 推荐项目。网站从项目索引读取数据，失败时使用内置快照。We curate and credit upstream creators; no third-party asset ownership is implied.
+> Star 为 2026-12-07 核查的 GitHub 公开页面快照，非实时排名。详情（费用/依赖、许可边界与核查状态）见 JSON 索引。网站在线读取索引，失败时使用内置快照。We curate and credit upstream creators; no third-party asset ownership is implied.
 
 <!-- andy-geo:start -->
 ## 一句话简介
